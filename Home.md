@@ -13,7 +13,7 @@ Caso você seja iniciante nessa parte (não em programação Java), você pode o
 
 ***
 
-Observação: Existem regras a serem seguidas antes de tudo, veja isso [aqui](https://github.com/BrutusGamesTeam/S-C-P-Java-Edition/wiki/ContentPackageRules) para tirar suas dúvidas e ver regras!
+Observação: Existem regras a serem seguidas antes de tudo, veja isso [aqui](https://github.com/BrutusGamesTeam/S-C-P-Java-Edition/wiki/CommunitaryPackageRules) para tirar suas dúvidas e ver regras!
 
 ## Tá, Mas como Faço para Publicar?
 Caso você esteja se referindo a publicar seu pacote de conteúdo comunitário, você poderá ir na página de [issues](https://github.com/BrutusGamesTeam/S-C-P-Java-Edition/issues)

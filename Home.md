@@ -8,7 +8,7 @@ Para saber como criar sua própria anomalia S.C.P, recomenda-se saber consistent
 * Veja os exemplos de anomalias S.C.P [aqui](https://github.com/BrutusGamesTeam/S-C-P-Java-Edition/wiki/SCPAnomalyExamples)
 * Veja como colaborar ao jogo com seu pacote comunitário [aqui](https://github.com/BrutusGamesTeam/S-C-P-Java-Edition/wiki/CommunitaryPackageGuide)
 
-## Como Criar meu Primeiro Pacote de Conteúdo Comunitário?
+## Como Criar meu Primeiro Pacote Comunitário?
 Caso você seja iniciante nessa parte (não em programação Java), você pode optar ver esse guia [aqui](https://github.com/BrutusGamesTeam/S-C-P-Java-Edition/wiki/CommunitaryPackageCreation) para detalhes melhores.
 
 ***

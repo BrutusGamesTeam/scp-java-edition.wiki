@@ -8,7 +8,7 @@ Algumas delas são na maioria das vezes **_classes que permitem instâncias e pr
 ***
 
 Exemplo de nomes:
-1. <Identificador da sua anomalia S.C.P>_<Nome do campo ou função da classe>: onde o **_Identificador da anomalia S.C.P_** deve ser em letras minúsculas enquanto o **_Nome do campo ou função_** deve seguir o clássico estilo **_camelCase_** (como exemplo genérico: scp173_snapNeck(target) que retorna nada por ser do **_Tipo void_** e o argumento do alvo representa uma entidade qualquer cujo seja uma **_Instância da classe Entity.java_** )
+1. <Identificador da sua anomalia S.C.P>_<Nome do campo ou função da classe>: onde o **_Identificador da anomalia S.C.P_** e **_Nome do campo ou função_** deve seguir o clássico estilo **_camelCase_** enquanto separados por um **Underscore** (como exemplo genérico: scp173_snapNeck(target) que retorna nada por ser do **_Tipo void_** e o argumento do alvo representa uma entidade qualquer cujo seja uma **_Instância da classe Entity.java_** )
 
 Opcional: usar comentários usando uma variante de **_Title Case_** com leves diferenças, como:
 

@@ -27,7 +27,7 @@ Por razões que combinam estética e facilidade de localizar
 Todos os seus CPacks devem ter os seus scripts no pacote ```org.scp.customs```.
 Não deve em hipótese alguma ficar em uma pasta anterior ou posterior
 
-## Exemplos de scripts customizados seguindo as boas práticas
+## Exemplos de scripts customizados seguindo as convenções listadas (apenas)
 ```java
 // Pacote do Código
 package org.scp.customs;

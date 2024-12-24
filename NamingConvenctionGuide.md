@@ -22,3 +22,36 @@ Opcional: usar comentários usando uma variante de **_Title Case_** com leves di
 
 ## Por que não usar ```scp173SnapNeck``` sem o uso de **Underscore**?
 Por razões que combinam estética e facilidade de localizar
+
+## Necessário saber que
+Todos os seus CPacks devem ter os seus scripts no pacote ```org.scp.customs```.
+Não deve em hipótese alguma ficar em uma pasta anterior ou posterior
+
+## Exemplos de scripts customizados seguindo as boas práticas
+```java
+// Pacote do Código
+package org.scp.customs;
+
+// Importações Importantes
+import org.scp.api.java.Entity;
+
+// Classe que Representa uma Entidade Customizada (Baby do Resident Evil 8 como Exemplo)
+public class Baby extends Entity
+{
+    // Construtores
+    
+    public Baby()
+    {
+        super("Me after touch on radioative trash and get rabies");
+    }
+    
+    // Funções
+    
+    @Override
+    public void baby_chaseTarget(Entity newTarget)
+    {
+        // Imprime um Texto da Perseguição
+        System.out.println("O alvo " + newTarget.entity_getPrintName() + " está sendo perseguido por " + this.entity_getPrintName());
+    }
+}
+```

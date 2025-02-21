@@ -30,7 +30,7 @@ Não deve em hipótese alguma ficar em uma pasta anterior ou posterior
 ## Exemplos de scripts customizados seguindo as convenções listadas (apenas)
 ```java
 // Pacote do Código
-package org.scp.customs;
+package org.scp.custom;
 
 // Importações Importantes
 import org.scp.api.java.Entity;
@@ -38,20 +38,23 @@ import org.scp.api.java.Entity;
 // Classe que Representa uma Entidade Customizada (Baby do Resident Evil 8 como Exemplo)
 public class Baby extends Entity
 {
-    // Construtores
+    // Construtores Básicos
     
+    // Construtor Único
     public Baby()
     {
+        // Chame o Construtor da Classe Herdada com o Nome
         super("Me after touch on radioative trash and get rabies");
     }
     
     // Funções
     
     @Override
+    // Persegue um novo Alvo
     public void baby_chaseTarget(Entity newTarget)
     {
         // Imprime um Texto da Perseguição
-        System.out.println("O alvo " + newTarget.entity_getPrintName() + " está sendo perseguido por " + this.entity_getPrintName());
+        System.out.println("[Entidade] > O alvo " + newTarget.entity_getPrintName() + " está sendo perseguido por " + this.entity_getPrintName());
     }
 }
 ```

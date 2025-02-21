@@ -8,23 +8,25 @@ Algumas delas são na maioria das vezes **_classes que permitem instâncias e pr
 ***
 
 Exemplo de nomes:
-1. [Identificador da sua anomalia S.C.P] **Underscore separando** [Nome do campo ou função da classe]: onde o **_Identificador da anomalia S.C.P_** e **_Nome do campo ou função_** deve seguir o clássico estilo **_camelCase_** enquanto separados por um **Underscore** (como exemplo genérico: scp173_snapNeck(target) que retorna nada por ser do **_Tipo void_** mas o argumento do alvo representa uma entidade qualquer cujo seja uma **_Instância da classe Entity.java_** )
+1. [Identificador da sua anomalia S.C.P] **Underscore separando** [Nome do campo ou função da classe]: onde o **_Identificador da anomalia S.C.P_** e **_Nome do campo ou função_** deve seguir o clássico estilo **_camelCase_** enquanto separados por um **Underscore** (como exemplo genérico: ```void scp173_snapNeck(target)``` que retorna nada por ser do **_Tipo void_** mas o argumento do alvo representa uma entidade qualquer cujo seja uma **_Instância da classe Entity.java_**).
 
-Opcional: usar comentários usando uma variante de **_Title Case_** com leves diferenças, como:
+Opcional: usar comentários usando uma variante de **_Title Case_** com as palavras-chave destacada como:
 
-1. > // Execute tal Função da Anomalia S.C.P
-2. > // Mate tal Alvo num Raio de tantos Metros
-3. > // faz a Entidade Falar com Sincronização Labial
+1. > // Execute a Função da Anomalia S.C.P
+2. > // Mate o Alvo em um Raio de tantos Metros
+3. > // Faz a Entidade Falar com Sincronização Labial
 4. > // Obtenha a Entidade mais Próxima da Anomalia S.C.P
-5. > // faz com que a Anomalia S.C.P Siga o Alvo Definido pelo Argumento da Entidade
+5. > // Faz com que a Anomalia S.C.P Siga o Alvo Definido pelo Argumento da Entidade
 6. > // Aplique uma certa Quantidade de Dano para a Anomalia S.C.P
-7. > // faz a Entidade fazer uma Dança "Gangman-Style" ao ver o Jogador
+7. > // Permite a Entidade fazer uma Dança "Gangman-Style" ao ver o Jogador
+
+Antes era somente as palavras-chave para destacar, mas a partir de hoje inclui a primeira palavra juntamente.
 
 ## Por que não usar ```scp173SnapNeck``` sem o uso de **Underscore**?
-Por razões que combinam estética e facilidade de localizar
+Por razões que combinam estética com facilidade de localizar.
 
 ## Necessário saber que
-Todos os seus CPacks devem ter os seus scripts no pacote ```org.scp.customs```.
+Todos os seus CPacks devem ter os seus scripts no pacote ```org.scp.custom```.
 Não deve em hipótese alguma ficar em uma pasta anterior ou posterior
 
 ## Exemplos de scripts customizados seguindo as convenções listadas (apenas)

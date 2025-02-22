@@ -5,7 +5,7 @@ Segue aqui uma lista de regras para seguir ao publicar:
 
 2 (21/02/2025): Não será tolerado a inclusão de malícias-criminais em CPacks, desde pornôgrafia-infantil até normalização de apologias;
 
-3 (21/02/2025): Em hipótese alguma coloque código malícioso, caso queira fazer algo imersivo demais, poderá incluir suporte à realidade mista/virtual/aumentada;
+3 (21/02/2025): Em hipótese alguma coloque código malícioso ou excessivamente intenso, caso queira fazer algo imersivo demais, poderá incluir suporte à realidade mista/virtual/aumentada;
 
 4 (21/02/2025): Será verificado quaisquer comentários ou frases que sirvam de segredos românticos, não poderá ter assédio ou ameaças a sí mesmo ou à pessoa direcionada;
 

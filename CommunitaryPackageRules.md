@@ -1,9 +1,9 @@
 # Regras de Publicação de Pacotes Comunitários (CPacks)
 Segue aqui uma lista de regras para seguir ao publicar:
 
-1 (21/02/2025): Não deve-se incluir referências que se enquadrem à apôlogia nazista, racista ou derivados, tanto explícitas e implícitas;
+1 (21/02/2025): Não deve-se incluir referências que se enquadrem à apologia nazista, racista ou derivados, tanto explícitas e implícitas;
 
-2 (21/02/2025): Não será tolerado a inclusão de malícias-criminais em CPacks, desde pornôgrafia-infantil até normalização de apôlogias;
+2 (21/02/2025): Não será tolerado a inclusão de malícias-criminais em CPacks, desde pornôgrafia-infantil até normalização de apologias;
 
 3 (21/02/2025): Em hipótese alguma coloque código malícioso, caso queira fazer algo imersivo demais, poderá incluir suporte à realidade mista/virtual/aumentada;
 
